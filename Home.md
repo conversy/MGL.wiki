@@ -28,7 +28,7 @@ glBindVertexBuffer(w->prev_loc, _coords_vbo, 0, 1*vi_size);
 * I had to define a blend equation e.g. glBlendEquation(GL_FUNC_ADD);
 * variables in shaders must be initialized, it seems there is a bug when a variable is declared, not initialized, and set in sub-blocks like conditionals (it seems to create a tmp variable in the scope of the block, not updating the declared one)
 * there is no support for single uniforms, you must use UBO. This is a limitation of the glslang compiler, there is an option to support them, but I could not make it work
-* in and out variables in all shader stage must be explicitly laid out with ```layout(xxx)```
+* in and out variables in all shader stages must be explicitly laid out with ```layout(xxx)```
 * I have an issue when enabling multiple vertex attributes on the same buffer object, it messes up the content
 * for ARB_multi_draw_indirect, you must use a specific draw_ids buffer, it's not possible to use the trick with using the baseInstance field of the command in the command buffer as an attribute
 
