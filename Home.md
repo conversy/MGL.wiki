@@ -1,6 +1,7 @@
 These are the things I had to do to support MGL in my app. As Michael told me, "the 4.6 path is narrow"...
 
-Note: it's not working yet. The app launches, with no crash, and I know thanks to metal capturing that the shaders succeed in producing valid fragments, but nothing show up in the window so far. For some reason the fragment seems discarded.
+Note: it's not working yet. The app launches, with no crash, and I know thanks to metal capturing that the shaders succeed in producing valid fragments, ~~but nothing show up in the window so far. For some reason the fragment seems discarded.~~ The reason was blending, it's not working as expected. Something shows up!
+
 Note 2: to enable capturing, uncomment out the code at the end of MTLRenderer.m (around line 3990). Do not forget to create an Info.plist file as per [https://stackoverflow.com/a/64172784](https://stackoverflow.com/a/64172784), and analyse the result with
 ```
 open -a xcode /path/to/MGL.gputrace
@@ -20,6 +21,7 @@ glBindVertexBuffer(w->prev_loc, _coords_vbo, 0, 1*vi_size);
 
 
 * there is no implementation of glBlitFramebuffer, glClearBufferv, glGet*
+* blending seems broken(?)
 * no need to glEnable(GL_PRIMITIVE_RESTART), nor glPrimitiveRestartIndex, as Metal defines it by default to 0xFFFF
 * use GL_RGBA8 and not GL_RGBA as internalFormat e.g. in glTextureImage2D(GL_TEXTURE_2D, 0, GL_RGBA8...
 * render buffer should be GL_RGBA (there is no GL_RGB render buffer in metal)
