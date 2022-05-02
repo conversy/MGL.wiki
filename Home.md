@@ -21,7 +21,7 @@ glBindVertexBuffer(w->prev_loc, _coords_vbo, 0, 1*vi_size);
 ```
 
 
-* there is no implementation of glBlitFramebuffer, glClearBufferv, glGet*
+* ~~there is no implementation of glBlitFramebuffer, glClearBufferv, glGet*~~ added
 * ~~blending seems broken(?)~~ fixed
 * no need to glEnable(GL_PRIMITIVE_RESTART), nor glPrimitiveRestartIndex, as Metal defines it by default to 0xFFFF or 0xFFFFFFFF
 * use GL_RGBA8 and not GL_RGBA as internalFormat e.g. in glTextureImage2D(GL_TEXTURE_2D, 0, GL_RGBA8...
