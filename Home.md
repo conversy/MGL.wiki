@@ -10,7 +10,7 @@ This is very helpful to find bugs, and also to explore how your app is rendered!
 
 ### Integrating MGL in your app:
 
-Have a look at [https://github.com/openglonmetal/MGL/blob/main/test_mgl/main.cpp](test_mgl/main.cpp), especially functions `main_sdl` or `main_glfw` to see how to create and use an MGL context with SDL or GLFW. Un-intuitively, you must open a legacy OpenGL 4.1 context (and not a Metal one), as MGL will rely on it to grab some default values. After that, you should create an MGL context, add make it available in SDL or GLFW callback functions (either with a global variable, or with a user-provided `void*` object passed to SDL or GLFW).
+Have a look at [https://github.com/openglonmetal/MGL/blob/main/test_mgl/main.cpp](test_mgl/main.cpp), especially functions `main_sdl` or `main_glfw` to see how to create and use an MGL context with SDL or GLFW. Un-intuitively, you must open a legacy OpenGL 4.1 context (and not a Metal one), as MGL will rely on it to grab some default values. After that, you should create an MGL context, and make it available to SDL or GLFW callback functions (either with a global variable, or with a user-provided `void*` object passed to SDL or GLFW).
 
 
 ### Porting guide:
