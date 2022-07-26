@@ -1,4 +1,4 @@
-This is a porting guide to support MGL in my app. As Michael told me, "the 4.6 path is narrow", so you need to use the core GL4.6 and GLSL4.6 functionalities only... but this will also give you the benefits of A-AZDO (almost "almost zero-driver overhead", as there are still few missing pieces, such as bindless_texture, I plan to work on it).
+This is a porting guide to support MGL in an Opengl4.6 app. As Michael said, "the 4.6 path is narrow", so you need to use the core GL4.6 and GLSL4.6 functionalities only... but this will also give you the benefits of A-AZDO (almost "almost zero-driver overhead", as there are still few missing pieces, such as `bindless_texture`).
 
 Note: it's not working perfectly yet but more and more is working.
 
